@@ -536,6 +536,34 @@
 
     .barber-card:nth-child(2)::before { background: var(--blue); }
 
+    .barber-card.hiring-card {
+      scroll-margin-top: 110px;
+      background: var(--cream);
+      border-style: dashed;
+    }
+
+    .barber-card.hiring-card::before { background: var(--yellow); }
+
+    .hiring-card .hiring-tag {
+      display: inline-block;
+      background: var(--red);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 3px;
+      margin-bottom: 0.6rem;
+    }
+
+    .hiring-card p a {
+      color: var(--black);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .barber-card h4 {
       font-family: var(--display);
       font-size: 1.6rem;
@@ -1071,6 +1099,7 @@
     <li><a href="#about">The Shop</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#location">Find Us</a></li>
+    <li><a href="#hiring">We're Hiring</a></li>
     <li>
       <a href="https://booksy.com/en-us/1574076_heyday-barbershop_barber-shop_15761_tampa"
          target="_blank" rel="noopener" class="nav-cta">Book Now</a>
@@ -1149,7 +1178,7 @@
       <div class="about-text">
         <p>Heyday is the kind of barbershop Seminole Heights deserves. No appointment apps with 47 upsells, no attitude, no muzak. Just two skilled Dereks who love what they do and take it seriously enough to keep you coming back.</p>
         <p>You'll find us on N Florida Ave doing the thing barbers have always done best — making people look and feel like themselves, only sharper. Whether you're a regular or just found us, you're welcome here.</p>
-        <p>Book online or walk in. Either way, you're leaving looking right.</p>
+        <p>Book online and show up. You're leaving looking right.</p>
 
         <div style="margin-top: 2rem;">
           <a class="btn btn-yellow btn-arrow"
@@ -1170,6 +1199,12 @@
           <h4>CAPTAIN D</h4>
           <span class="aka">Derek No. 2</span>
           <p>Precision fades, classic cuts, and the kind of shop talk that makes the chair feel like 20 minutes even when it&rsquo;s 40. He runs a tight ship and knows your head better than you do.</p>
+        </div>
+        <div class="barber-card hiring-card" id="hiring">
+          <span class="hiring-tag">Now Hiring</span>
+          <h4>CHAIR NO. 3</h4>
+          <span class="aka">Your name here</span>
+          <p>We added a new seat to the shop and need a barber to fill it. Licensed, solid fades, good with people, no egos. Bring your skills and your book. Send us a DM on Instagram at <a href="https://www.instagram.com/heydaybarbershoptampa/" target="_blank" rel="noopener">@heydaybarbershoptampa</a> and come meet the Dereks.</p>
         </div>
         <div class="review-badge">
           <span class="big-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
@@ -1276,8 +1311,7 @@
                 <strong>Hours</strong>
                 Current hours and availability on
                 <a href="https://booksy.com/en-us/1574076_heyday-barbershop_barber-shop_15761_tampa"
-                   target="_blank" rel="noopener">Booksy</a>.<br />
-                Walk-ins welcome when chairs are open.
+                   target="_blank" rel="noopener">Booksy</a>.
               </div>
             </div>
             <div class="info-row">
